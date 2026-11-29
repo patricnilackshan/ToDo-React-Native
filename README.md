@@ -43,8 +43,8 @@ A personal mobile project: a simple to-do application that runs on Android, iOS 
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/ToDo-ReactNative-App.git
-cd ToDo-ReactNative-App
+git clone https://github.com/patricnilackshan/todo-react-native.git
+cd todo-react-native
 npm install
 npx expo start -c     # start Metro with a cleared cache
 ```
@@ -61,7 +61,7 @@ npm test           # Jest in watch mode
 ## Project Structure
 
 ```
-ToDo-ReactNative-App/
+todo-react-native/
 ├── app/
 │   └── index.tsx          # main screen: reducer, AsyncStorage persistence, UI
 ├── assets/images/         # app icon and splash image
